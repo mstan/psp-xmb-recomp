@@ -96,3 +96,7 @@ modified.
 This project contains no Sony firmware or code. You must supply firmware
 dumped from your own PSP. PSP and XMB are trademarks of Sony Interactive
 Entertainment. This project is not affiliated with or endorsed by Sony.
+
+Original files in this repository are licensed under the PolyForm
+Noncommercial License 1.0.0; the engine keeps its own licenses. See
+[LICENSING.md](LICENSING.md).
